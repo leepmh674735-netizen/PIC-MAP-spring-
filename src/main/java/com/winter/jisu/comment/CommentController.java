@@ -10,6 +10,8 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.ResponseBody;
 
+import com.winter.jisu.comments.CommentsDTO;
+
 import jakarta.servlet.http.HttpSession;
 
 @Controller
@@ -51,9 +53,9 @@ public class CommentController {
 	@PostMapping("/add")
 	public String addComment(@RequestParam Long boardNum, 
 			                 @RequestParam String content, HttpSession session,
-			                   Model model) throws Exception {
+			                   Module model) throws Exception {
 		
-		MemberDTO memberDTO = (MemberDTO) session.getAttribute("member");
+		memberDTO memberDTO = (MemberDTO) session.getAttribute("member");
 		if (memberDTO == null) {
 			return "로그인이 필요합니다."; 
 		}
@@ -73,15 +75,17 @@ public class CommentController {
 		
 		int result = commentService.addComment(commentsDTO);
 		if (result <= 0) {
+			
 			model.addAttribute("msg", "fail"); 
+			
 		} else {
+			
 			model.addAttribute("msg", "success"); 
 		}
 
 		
 		return "commons/result";
 	}
-
 	
 	
 }

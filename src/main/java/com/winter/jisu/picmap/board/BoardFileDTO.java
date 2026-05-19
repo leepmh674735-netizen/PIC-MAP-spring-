@@ -8,6 +8,7 @@ public class BoardFileDTO extends FileDTO {
 		return boardNum;
 	}
 	
+	
 	public void setBoardNum(Long boardNum) {
 		this.boardNum = boardNum;
 	}
