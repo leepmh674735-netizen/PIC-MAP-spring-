@@ -45,7 +45,7 @@ public class CommentController {
 	@GetMapping("getTotalCount")
 	@ResponseBody 
 	public Long getTotalCount(CommentsDTO commentsDTO) throws Exception {
-		// 서비스 계층을 호출하여 특정 게시글의 댓글 수를 반환함
+		
 		return commentService.getTotalCount(commentsDTO);
 	}
 

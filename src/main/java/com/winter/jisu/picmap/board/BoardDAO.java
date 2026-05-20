@@ -4,6 +4,9 @@ import java.util.List;
 
 public interface BoardDAO {
 	
+	
+	
+	
 	public List<BoardDTO> getList(Pager pager) throws Exception;
 	
 	public Long getTotalCount(Pager pager) throws Exception;

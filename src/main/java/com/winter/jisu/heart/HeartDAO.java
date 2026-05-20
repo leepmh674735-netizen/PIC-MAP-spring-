@@ -44,4 +44,3 @@ public class HeartDAO {
 		return sqlSession.selectOne(NAMESPACE + "noticeHeartCount", heartDTO);
 	}
 }
-}

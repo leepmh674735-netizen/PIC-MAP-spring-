@@ -16,6 +16,7 @@ public class CommentService {
 
 	@Autowired
 	private CommentDAO commentDAO; 
+	
 	@Autowired
 	private HeartCommentsDAO heartCommentDAO;
 
@@ -35,6 +36,7 @@ public class CommentService {
 		return commentDAO.getComentByBoard(map);
 	}
 
+	
 	
 	public int addComment(CommentDTO commentsDTO) throws Exception {
 		

@@ -7,7 +7,7 @@ public class FollowDTO {
 	public Long getFollowNum() {
 		return followNum;
 	}
-	public void setFollowNum(Long followNum) {
+	public void setToFollowNum(Long followNum) {
 		this.followNum = followNum;
 	}
 	public Long getFromFollow() {
@@ -22,8 +22,4 @@ public class FollowDTO {
 	public void setToFollow(Long toFollow) {
 		this.toFollow = toFollow;
 	}
-	public void setFollowNum(Long followNum) {
-		this.followNum = followNum;
-	}
-
 }
